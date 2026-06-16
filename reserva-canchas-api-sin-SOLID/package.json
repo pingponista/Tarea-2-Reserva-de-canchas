@@ -1,0 +1,16 @@
+{
+  "name": "reserva-canchas-api-sin-solid",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server-malo.js",
+  "scripts": {
+    "dev": "node --watch server-malo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
